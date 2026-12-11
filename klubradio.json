@@ -1,8 +1,8 @@
 {
-  "uid": "urn:uuid:e38000cb-1ea0-41db-9849-cbf7b9dddc71",
-  "updateDate": "2026-12-10T23:33:44+00:00",
+  "uid": "urn:uuid:38e27775-bf01-4af7-9c02-4d8367c9902f",
+  "updateDate": "2026-12-11T23:56:14+00:00",
   "titleText": "Latest news from Klub Radio",
   "mainText": "",
-  "streamUrl": "https://www.klubradio.hu/data/hanganyagok/2026/12/10/archivum_alenyeg18_261210.mp3",
+  "streamUrl": "https://www.klubradio.hu/data/hanganyagok/2026/12/11/archivum_alenyeg18_261211.mp3",
   "redirectionUrl": "https://www.klubradio.hu/"
 }
